@@ -45,7 +45,7 @@ def get_db_connection():
     return mysql.connect(
         host="localhost",
         user="root",
-        password="password123",  # <-- Update with your local MySQL password
+        password="your password",  # <-- Update with your local MySQL password
         database="Enterprise_IMS",
         autocommit=True
     )
